@@ -24,7 +24,6 @@ import { Prompt } from './prompts/prompt.entity';
 import { PromptsModule } from './prompts/prompts.module';
 import { Label } from './labels/label.entity';
 import { LabelsModule } from './labels/labels.module';
-import { PaymentModule } from './payment/payment.module';
 
 @Module({
   imports: [
@@ -87,7 +86,6 @@ import { PaymentModule } from './payment/payment.module';
     AnnouncementModule,
     PromptsModule,
     LabelsModule,
-    PaymentModule,
   ],
   controllers: [AppController],
   providers: [

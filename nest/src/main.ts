@@ -7,10 +7,7 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { AppConfig } from './config/config.interface';
 
 async function bootstrap() {
-  // https://docs.nestjs.com/faq/raw-body
-  const app = await NestFactory.create<NestExpressApplication>(AppModule, {
-    rawBody: true,
-  });
+  const app = await NestFactory.create<NestExpressApplication>(AppModule);
 
   // https://docs.nestjs.com/security/cors
   app.enableCors();

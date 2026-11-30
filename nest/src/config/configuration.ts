@@ -60,14 +60,5 @@ export default registerAs('app', (): AppConfig => {
       config: firebaseConfig,
       serviceAccountKey: serviceAccountKey,
     },
-    creem: {
-      testMode: process.env.CREEM_TEST_MODE === 'true',
-      apiKey: process.env.CREEM_API_KEY!,
-      webhookSecret: process.env.CREEM_WEBHOOK_SECRET!,
-      products: JSON.parse(process.env.CREEM_PRODUCTS!) as Record<
-        string,
-        number
-      >,
-    },
   };
 });

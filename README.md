@@ -10,7 +10,6 @@ A full-stack web platform for interacting with various LLMs (OpenAI, Gemini, Cla
 - **Authentication**: Firebase (Email Verification), Google Sign-In
 - **Infrastructure**: Linux (Debian 12), Kubernetes (K3S), Nginx
 - **DevOps**: GitHub Actions
-- **Payment**: Creem
 
 ## Live Demo
 

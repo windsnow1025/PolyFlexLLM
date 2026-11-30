@@ -31,13 +31,6 @@ export interface FirebaseConfig {
   serviceAccountKey: ServiceAccount;
 }
 
-export interface CreemConfig {
-  testMode: boolean;
-  apiKey: string;
-  webhookSecret: string;
-  products: Record<string, number>;
-}
-
 export interface AppConfig {
   port: number;
   jwtSecret: string;
@@ -47,5 +40,4 @@ export interface AppConfig {
   googleClientId: string;
   firebase: FirebaseConfig;
   frontendUrl: string;
-  creem: CreemConfig;
 }

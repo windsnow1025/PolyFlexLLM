@@ -15,8 +15,6 @@ docs/AuthTokenEmailReqDto.md
 docs/AuthTokenGoogleReqDto.md
 docs/AuthTokenResDto.md
 docs/AuthTokenUsernameReqDto.md
-docs/CheckoutReqDto.md
-docs/CheckoutResDto.md
 docs/Content.md
 docs/ConversationLabelReqDto.md
 docs/ConversationNameReqDto.md
@@ -33,8 +31,6 @@ docs/LabelReqDto.md
 docs/LabelResDto.md
 docs/LabelsApi.md
 docs/Message.md
-docs/PaymentApi.md
-docs/ProductResDto.md
 docs/PromptNameReqDto.md
 docs/PromptReqDto.md
 docs/PromptResDto.md

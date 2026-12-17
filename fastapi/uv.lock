@@ -623,7 +623,7 @@ requires-dist = [
     { name = "attrs", specifier = ">=22.2.0" },
     { name = "fastapi", extras = ["standard"], specifier = "==0.128.0" },
     { name = "httpx", specifier = ">=0.23.0,<0.29.0" },
-    { name = "llm-bridge", specifier = "==2.5.3" },
+    { name = "llm-bridge", specifier = "==2.5.4" },
     { name = "python-dateutil", specifier = ">=2.8.0,<3.0.0" },
     { name = "python-dotenv", specifier = "==1.2.2" },
     { name = "python-jose", extras = ["cryptography"], specifier = "==3.5.0" },
@@ -1104,7 +1104,7 @@ wheels = [
 
 [[package]]
 name = "llm-bridge"
-version = "2.5.3"
+version = "2.5.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anthropic" },
@@ -1118,9 +1118,9 @@ dependencies = [
     { name = "tenacity" },
     { name = "xai-sdk" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/44/d7/e73694e1c2c0fadd5632ab940e24dbd9dd25126f71b6db21eb839e9e8c5e/llm_bridge-2.5.3.tar.gz", hash = "sha256:9c0bb7a4e5ac0471dd3f9e35607ece02ead61399deb792a29387a73aa4eed84e", size = 137250, upload-time = "2026-11-24T01:20:33.7Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/bb/e49e9a657ff1bba96371e19a35f77d24c26d21b04aae8b76719004025f5b/llm_bridge-2.5.4.tar.gz", hash = "sha256:41538634c5403f76ac36529ab71386400f57bf9adb4dd786b667d4463feea24f", size = 137223, upload-time = "2026-12-17T02:39:14.943Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b5/42/1e0a40fa40d6691f1697aaa57e136bf92b80486208f49718b3776f368171/llm_bridge-2.5.3-py3-none-any.whl", hash = "sha256:3736fe38a771827952d0fef78d124caaf144ec7026fd22e6b2ac3043ac5cff20", size = 56413, upload-time = "2026-11-24T01:20:32.754Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/77/8d86ad92ebcc4675f12ee42dd82228be0d9cfba1cff2d735f983e827a13d/llm_bridge-2.5.4-py3-none-any.whl", hash = "sha256:40d12779394e7c3f838ec247995c597b4b05f21c145bddc0c07621fe4a623673", size = 56385, upload-time = "2026-12-17T02:39:13.989Z" },
 ]
 
 [[package]]

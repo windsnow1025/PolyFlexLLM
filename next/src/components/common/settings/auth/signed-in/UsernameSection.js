@@ -29,7 +29,7 @@ function UsernameSection() {
   };
 
   const handleUpdateUsername = async () => {
-    if (!userLogic.validateUsernameOrPassword(newUsername)) {
+    if (!userLogic.validateUsername(newUsername)) {
       showAlert("Username invalid. Must be 4-32 ASCII characters.", 'warning');
       return;
     }

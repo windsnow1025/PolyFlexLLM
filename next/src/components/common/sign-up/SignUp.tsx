@@ -18,7 +18,7 @@ import {useRouter} from 'next/router';
 import UserLogic from '@/lib/common/user/UserLogic';
 import {wait} from '@/components/common/utils/Wait';
 import {EmailVerificationReqDtoPurposeEnum} from '@/client/nest';
-import {ResendCooldownSeconds} from '@/lib/common/Constants';
+import {PasswordRequirement, ResendCooldownSeconds} from '@/lib/common/Constants';
 import Divider from '@mui/material/Divider';
 import GoogleSignInButton from '@/components/common/components/GoogleSignInButton';
 
@@ -125,9 +125,9 @@ export default function SignUp() {
 
     let isValid = true;
 
-    if (!password.value || password.value.length < 6) {
+    if (!userLogic.validatePassword(password.value)) {
       setPasswordError(true);
-      setPasswordErrorMessage('Password must be at least 6 characters long.');
+      setPasswordErrorMessage(PasswordRequirement);
       isValid = false;
     } else {
       setPasswordError(false);

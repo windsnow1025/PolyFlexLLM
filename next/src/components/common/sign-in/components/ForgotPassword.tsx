@@ -10,6 +10,7 @@ import OutlinedInput from '@mui/material/OutlinedInput';
 import Snackbar from '@mui/material/Snackbar';
 import UserLogic from '@/lib/common/user/UserLogic';
 import {useRouter} from 'next/router';
+import {PasswordRequirement} from '@/lib/common/Constants';
 
 interface ForgotPasswordProps {
   open: boolean;
@@ -62,8 +63,8 @@ export default function ForgotPassword({ open, handleClose }: ForgotPasswordProp
   };
 
   const updatePassword = async (email: string, password: string, token: string) => {
-    if (!userLogic.validateUsernameOrPassword(password)) {
-      showAlert('New password invalid. Must be 4-32 ASCII characters.', 'error');
+    if (!userLogic.validatePassword(password)) {
+      showAlert(PasswordRequirement, 'error');
       return;
     }
     try {

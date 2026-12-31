@@ -202,9 +202,15 @@ export default class UserLogic {
     }
   }
 
-  validateUsernameOrPassword(input: string) {
+  validateUsername(username: string) {
     const asciiRegex = /^[\x21-\x7E]{4,32}$/;
-    return asciiRegex.test(input);
+    return asciiRegex.test(username);
+  }
+
+  // Same rule as IsStrongPassword of class-validator
+  validatePassword(password: string) {
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[-#!$@£%^&*()_+|~=`{}[\]:";'<>?,./\\ ]).{8,}$/;
+    return passwordRegex.test(password);
   }
 
   validateEmail(email: string) {

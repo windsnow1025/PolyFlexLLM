@@ -2,6 +2,7 @@ import React, {useEffect, useMemo, useState} from 'react';
 import UserLogic from "@/lib/common/user/UserLogic";
 import TextField from "@mui/material/TextField";
 import {Alert, Button, Snackbar} from "@mui/material";
+import {PasswordRequirement} from "@/lib/common/Constants";
 
 function PasswordSection() {
   const [hasPassword, setHasPassword] = useState(true);
@@ -45,8 +46,8 @@ function PasswordSection() {
   }, [newPassword, confirmNewPassword]);
 
   const handleUpdatePassword = async () => {
-    if (!userLogic.validateUsernameOrPassword(newPassword)) {
-      showAlert("Password invalid. Must be 4-32 ASCII characters.", 'warning');
+    if (!userLogic.validatePassword(newPassword)) {
+      showAlert(PasswordRequirement, 'warning');
       return;
     }
 

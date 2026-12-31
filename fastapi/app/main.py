@@ -53,4 +53,4 @@ async def fallback_exception_handler(request: Request, exc: Exception) -> JSONRe
 
 app.include_router(root_router)
 app.include_router(chat_router)
-app.include_router(messages_convert_router)
+# app.include_router(messages_convert_router)

@@ -1,4 +1,11 @@
-import { IsEnum, IsNumber, IsString, IsUrl, Min } from 'class-validator';
+import {
+  IsEnum,
+  IsNumber,
+  IsString,
+  IsStrongPassword,
+  IsUrl,
+  Min,
+} from 'class-validator';
 import { EmailVerificationPurpose } from '../enums/email-verification-purpose.enum';
 
 export class UserSignUpReqDto {
@@ -9,6 +16,7 @@ export class UserSignUpReqDto {
   email: string;
 
   @IsString()
+  @IsStrongPassword()
   password: string;
 
   @IsString()
@@ -36,6 +44,7 @@ export class VerifiedEmailPasswordReqDto {
   email: string;
 
   @IsString()
+  @IsStrongPassword()
   password: string;
 
   @IsString()
@@ -54,6 +63,7 @@ export class UserUsernameReqDto {
 
 export class UserPasswordReqDto {
   @IsString()
+  @IsStrongPassword()
   password: string;
 }
 
